@@ -42,7 +42,7 @@ A Python Flask application that:
 
 ### Setup (without Docker)
 ```bash
-git clone https://github.com/YOUSEF67/pipdrive.git
+git clone https://github.com/yousefsallem/pipdrive.git
 cd pipdrive
 python -m venv .venv
 source .venv/bin/activate
